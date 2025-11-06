@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+   <head>
+      <meta charset="utf-8">
+      <script src="/js/dom.js"> </script>
+      <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+   </head>
+   <!-- Nama : Muhafidh -->
+    <!-- Nim : 41521010019 -->
+   <body id="bd">
+      <h1>Soal Essay: Document Object Model</h1>
+      <div> 
+         <img id="img1" src="thumbnails\flo1.jpg"></img>
+         <img id="img2" src="thumbnails\flo2.jpg"></img>
+         <img id="img3" src="thumbnails\flo3.jpg"></img>
+      </div>
+
+      <div>
+         <p id="text1">Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+      </div>
+
+      <form action="#">
+         <input type="button" id="chtext" value="Change Text Color"></input> 
+         <input type="button" id="bccol" value="Change Background Color"></input> 
+      </form>
+
+      <div id="basket" style="border-style:solid">
+         <p id="basketstat">The flower basket currently contains 0 flowers.</p>
+      </div>
+      <br>
+       <div class="back-btn">
+        <a href="/" class="btn btn-primary">Previous</a>
+      </div>
+   </body>
+</html>
